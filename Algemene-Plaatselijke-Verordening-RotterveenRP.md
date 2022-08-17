@@ -33,7 +33,7 @@ Dit zijn slechts enkele voorbeelden, elke vorm van cheaten word zwaar bestraft.
 
 ### Artikel 5. Metagaming
 1. Speler die informatie verkrijgt buitenom het karakter waar speler mee speelt in de game
-2. 
+2.
 
 ### Regels in het kort
 ***
