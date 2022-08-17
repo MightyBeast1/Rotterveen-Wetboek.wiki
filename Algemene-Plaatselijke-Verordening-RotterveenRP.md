@@ -14,8 +14,25 @@
    * Bepaald
    * Worden
 
-### Artikel 2. Cheats
-1. Speler die gebruikt maakt van cheats of andere vergelijkebare hulpmiddelen in de game worden bestraft volgens cat.NOGINTEVULLEN
+### Artikel 2. VDM / RDM
+1. VDM (Vehicle death match), speler die mensen om het leven brengt met het behulp van een voertuig word bestraft volgens cat.NOGINTVULLEN
+2. RDM (Random death match), speler die mensen om het leven brengt door middel van in elkaar slaan of met het behulp van een vuurwapen ZONDER reden, word bestraft volgens cat.NOGINTEVULLEN
+
+### Artikel 3. Cheats
+1. Speler die software / hulpmiddelen gebruikt om roleplay of de game te beinvloeden word bestraft volgens cat.NOGINTEVULLEN
+2. Enkele voorbeelden uit lid 1 in hiervan zijn
+   * Crosshair 
+   * Auto-Aim
+   * Geld cheats
+
+Dit zijn slechts enkele voorbeelden, elke vorm van cheaten word zwaar bestraft.
+
+### Artikel 4. Exploits
+1. Speler die gebruik maakt van exploits zal bestraft worden volgens cat.NOGINTEVULLEN
+2. Speler die gebruik maakt bugs / misstanden om hier voordeel uit te halen zal bestraft worden volgens cat.NOGINTEVULLEN
+
+### Artikel 5. Metagaming
+1. Speler die informatie verkrijgt buitenom het karakter waar speler mee speelt in de game
 2. 
 
 ### Regels in het kort
